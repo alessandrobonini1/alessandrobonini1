@@ -2,6 +2,8 @@
 
 Una raccolta dei progetti a cui sto lavorando.
 
+[![Anteprima della pagina «I miei progetti»: scheda Gestionale Hotel con sito pubblico e codice sorgente privato](anteprima.png)](https://alessandrobonini1.github.io/portfolio-progetti/)
+
 ## Gestionale Hotel
 
 **Sito: pubblico** · **Codice sorgente: privato**
