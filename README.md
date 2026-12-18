@@ -2,7 +2,7 @@
 
 Una raccolta dei progetti a cui sto lavorando.
 
-[![Anteprima della pagina «I miei progetti»: scheda Gestionale Hotel con sito pubblico e codice sorgente privato](anteprima.png)](https://alessandrobonini1.github.io/portfolio-progetti/)
+[![Anteprima della pagina «I miei progetti»: schede Gestionale Hotel e Cloud Studenti, entrambe con sito pubblico e codice sorgente privato](anteprima.png)](https://alessandrobonini1.github.io/portfolio-progetti/)
 
 ## Gestionale Hotel
 
@@ -13,6 +13,16 @@ Applicazione web per la gestione di un hotel: un unico posto dove tenere sotto c
 - [Apri il gestionale](https://gestionale.hotelonweb.it/)
 
 Il codice sorgente non è consultabile pubblicamente.
+
+## Cloud Studenti
+
+**Sito: pubblico** · **Codice sorgente: privato**
+
+Piattaforma per la scuola: ogni studente ha il suo spazio web dove pubblicare i propri siti, caricandoli dal browser o con FileZilla. Il prof gestisce classi, spazio disponibile, credenziali, compiti con consegna e voto, e il controllo dei contenuti.
+
+- [Apri il cloud](https://profbonini.duckdns.org/)
+
+L'accesso è riservato a studenti e docenti con le credenziali. Il codice sorgente non è consultabile pubblicamente.
 
 ---
 
