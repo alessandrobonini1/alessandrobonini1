@@ -2,7 +2,7 @@
 
 Una raccolta dei progetti a cui sto lavorando.
 
-[![Anteprima della pagina «I miei progetti»: schede Gestionale Hotel e Cloud Studenti, entrambe con sito pubblico e codice sorgente privato](anteprima.png)](https://alessandrobonini1.github.io/portfolio-progetti/)
+[![Anteprima della pagina «I miei progetti»: schede Gestionale Hotel, Cloud Studenti e Vacanze in Hotel, tutte con sito pubblico e codice sorgente privato](anteprima.png)](https://alessandrobonini1.github.io/portfolio-progetti/)
 
 ## Gestionale Hotel
 
@@ -23,6 +23,16 @@ Piattaforma per la scuola: ogni studente ha il suo spazio web dove pubblicare i 
 - [Apri il cloud](https://profbonini.duckdns.org/)
 
 L'accesso è riservato a studenti e docenti con le credenziali. Il codice sorgente non è consultabile pubblicamente.
+
+## Vacanze in Hotel
+
+**Sito: pubblico** · **Codice sorgente: privato**
+
+Portale per trovare un hotel e chiedere un preventivo: gli ospiti confrontano le strutture, gli albergatori gestiscono la propria scheda e le richieste. Include l'elenco degli hotel della Riviera romagnola.
+
+- [Apri il portale](https://www.vacanze-in-hotel.it/)
+
+Il codice sorgente non è consultabile pubblicamente.
 
 ---
 
