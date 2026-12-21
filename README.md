@@ -2,7 +2,7 @@
 
 Una raccolta dei progetti a cui sto lavorando.
 
-[![Anteprima della pagina «I miei progetti»: schede Gestionale Hotel, Cloud Studenti e Vacanze in Hotel, tutte con sito pubblico e codice sorgente privato](anteprima.png)](https://alessandrobonini1.github.io/portfolio-progetti/)
+[![Anteprima della pagina «I miei progetti»: schede Gestionale Hotel, Cloud Studenti e Vacanze in Hotel, tutte con sito pubblico e codice sorgente privato](anteprima-3-schede.png)](https://alessandrobonini1.github.io/portfolio-progetti/)
 
 ## Gestionale Hotel
 
